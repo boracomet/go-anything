@@ -3142,3 +3142,653 @@
 {"fn": "goany_strnstr", "args": [{"$bytes": [255, 254, 255]}, {"$bytes": [122, 122]}, 2]}
 {"fn": "goany_strnstr", "args": [{"$bytes": [255, 254, 255]}, {"$bytes": [122, 122]}, 3]}
 {"fn": "goany_stristr", "args": [{"$bytes": [255, 254, 255]}, {"$bytes": [122, 122]}]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": []}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [102, 111, 111]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [98, 97, 114]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 98, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 44, 98]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [120, 44, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 97]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [97, 124, 99]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": []}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": []}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": []}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": []}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": []}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44, 98, 44, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44, 98, 44, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44, 98, 44, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44, 98, 44, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44, 98, 44, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [102, 111, 111, 44, 98, 97, 114]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [98, 97, 114, 44, 102, 111, 111]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 97, 44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 97, 44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 97, 44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 97, 44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 97, 44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 124, 98, 124, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 124, 98, 124, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 124, 98, 124, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 124, 98, 124, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 124, 98, 124, 99]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [44, 97]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [44, 97]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [44, 97]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [44, 97]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [44, 97]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 44]}, 0]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 44]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 124]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 97]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, -1]}
+{"fn": "goany_match_list", "args": [{"$bytes": [44]}, {"$bytes": [97, 98, 44, 97, 98, 99]}, 0]}

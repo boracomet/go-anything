@@ -179,7 +179,7 @@ machine, so they are lower bounds.
 | [spring-payroll](demo/real-world/spring-payroll/README.md) | spring-guides/tut-rest's payroll service (Spring Boot 3.5, JPA on H2) moved to `net/http` | 164/164 requests identical, 0% fallback, lifted |
 | [prettier-go](demo/real-world/prettier-go/README.md) | Prettier 3.10.1, whole (JS/TS, CSS/SCSS/Less, Markdown, YAML, GraphQL) | 59/59 real files byte for byte, 13.8x one process per file; 4.6% fallback (rust-anything: 7.9%) |
 | [eslint-go](demo/real-world/eslint-go/README.md) | ESLint 10.15.0 and its 90 rules, whole | 11,149/11,149 runs identical, 3.4% fallback; 19.5x on 441 real files |
-| [ffmpeg-go](demo/real-world/ffmpeg-go/README.md) | 12 modules of FFmpeg's libavutil (C) | 59,425 calls match, `gate` passes on each |
+| [ffmpeg-go](demo/real-world/ffmpeg-go/README.md) | 12 modules of FFmpeg's libavutil (C) | 59,563 calls match, `gate` passes on each |
 | [fuse-go](demo/real-world/fuse-go/README.md) | Fuse.js's relevance scoring | 3,422/3,422 cases, 180/180 searches ranked as Fuse ranks them |
 | [json-server-go](demo/real-world/json-server-go/README.md) | json-server's four pure units | 1,428 and 858 cases match |
 

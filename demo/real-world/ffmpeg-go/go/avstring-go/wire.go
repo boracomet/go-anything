@@ -14,7 +14,6 @@ var funcs = map[string]goany.Func{
 	"av_strcasecmp":  callAvStrcasecmp,
 	"av_strncasecmp": callAvStrncasecmp,
 	"av_match_name":  callAvMatchName,
-	"av_match_list":  callAvMatchList,
 }
 
 func callAvStrlcpy(a *goany.Args) goany.Answer {
@@ -93,24 +92,6 @@ func callAvMatchName(a *goany.Args) goany.Answer {
 	return ans
 }
 
-func callAvMatchList(a *goany.Args) goany.Answer {
-	arg0, err := goany.Arg(a, 0, "name", goany.Bytes)
-	if err != nil {
-		return goany.Fail(err)
-	}
-	arg1, err := goany.Arg(a, 1, "list", goany.Bytes)
-	if err != nil {
-		return goany.Fail(err)
-	}
-	arg2, err := goany.Arg(a, 2, "separator", goany.Int64)
-	if err != nil {
-		return goany.Fail(err)
-	}
-	out, err := port.AvMatchList(arg0, arg1, arg2)
-	ans := goany.Return(goany.EncInt(out), err)
-	return ans
-}
-
 // wireAvStrcasecmp is `av_strcasecmp` over the binary wire.
 func wireAvStrcasecmp(r *goany.Reader, w *goany.Writer) error {
 	arg0 := r.Bytes()
@@ -157,26 +138,10 @@ func wireAvMatchName(r *goany.Reader, w *goany.Writer) error {
 	return nil
 }
 
-// wireAvMatchList is `av_match_list` over the binary wire.
-func wireAvMatchList(r *goany.Reader, w *goany.Writer) error {
-	arg0 := r.Bytes()
-	arg1 := r.Bytes()
-	arg2 := r.Int()
-	if r.Finish() != nil {
-		return goany.ErrFallback
-	}
-	out, err := port.AvMatchList(arg0, arg1, arg2)
-	if err != nil {
-		return err
-	}
-	w.Int(out)
-	return nil
-}
-
 // wireTable is what GoAnythingWire answers: the functions that cross the binary wire, by
 // index, and the batch classes.
 var wireTable = &goany.WireTable{
-	Funcs:   []goany.WireFunc{wireAvStrcasecmp, wireAvStrncasecmp, wireAvMatchName, wireAvMatchList},
-	Names:   []string{"av_strcasecmp", "av_strncasecmp", "av_match_name", "av_match_list"},
+	Funcs:   []goany.WireFunc{wireAvStrcasecmp, wireAvStrncasecmp, wireAvMatchName},
+	Names:   []string{"av_strcasecmp", "av_strncasecmp", "av_match_name"},
 	Batches: []goany.BatchClass{},
 }

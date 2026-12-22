@@ -167,8 +167,8 @@ for name in [b"", b"foo", b"FOO", b"bar", b"fo", b"foobar", b"mp4", b"mj2", b"x"
 lists = [b"", b"a", b"a,b,c", b"foo,bar", b"bar,foo", b"aa,a", b"a|b|c", b",a", b"a,", b"ab,abc"]
 for name in [b"", b"a", b"b", b"c", b"foo", b"bar", b"ab", b"abc", b"a,b", b"x,c", b"aa", b"a|c", b","]:
     for li in lists:
-        for sep in (ord(","), ord("|"), ord("a"), -1):
-            add(A, "av_match_list", bts(name), bts(li), sep)
+        for sep in (ord(","), ord("|"), ord("a"), -1, 0):
+            add(AW, "goany_match_list", bts(name), bts(li), sep)
 
 # ---- parseutils.c --------------------------------------------------------------------------
 P = "parseutils-go"

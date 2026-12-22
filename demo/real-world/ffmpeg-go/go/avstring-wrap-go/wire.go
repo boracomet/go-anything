@@ -9,10 +9,11 @@ import (
 
 // funcs are the exports GoAnythingCall answers, by the original's names.
 var funcs = map[string]goany.Func{
-	"goany_strstart":  callGoanyStrstart,
-	"goany_stristart": callGoanyStristart,
-	"goany_stristr":   callGoanyStristr,
-	"goany_strnstr":   callGoanyStrnstr,
+	"goany_strstart":   callGoanyStrstart,
+	"goany_stristart":  callGoanyStristart,
+	"goany_stristr":    callGoanyStristr,
+	"goany_strnstr":    callGoanyStrnstr,
+	"goany_match_list": callGoanyMatchList,
 }
 
 func callGoanyStrstart(a *goany.Args) goany.Answer {
@@ -85,6 +86,24 @@ func callGoanyStrnstr(a *goany.Args) goany.Answer {
 	return ans
 }
 
+func callGoanyMatchList(a *goany.Args) goany.Answer {
+	arg0, err := goany.Arg(a, 0, "name", goany.Bytes)
+	if err != nil {
+		return goany.Fail(err)
+	}
+	arg1, err := goany.Arg(a, 1, "list", goany.Bytes)
+	if err != nil {
+		return goany.Fail(err)
+	}
+	arg2, err := goany.Arg(a, 2, "separator", goany.Int64)
+	if err != nil {
+		return goany.Fail(err)
+	}
+	out, err := port.GoanyMatchList(arg0, arg1, arg2)
+	ans := goany.Return(goany.EncInt(out), err)
+	return ans
+}
+
 // wireGoanyStristr is `goany_stristr` over the binary wire.
 func wireGoanyStristr(r *goany.Reader, w *goany.Writer) error {
 	arg0 := r.Bytes()
@@ -116,10 +135,26 @@ func wireGoanyStrnstr(r *goany.Reader, w *goany.Writer) error {
 	return nil
 }
 
+// wireGoanyMatchList is `goany_match_list` over the binary wire.
+func wireGoanyMatchList(r *goany.Reader, w *goany.Writer) error {
+	arg0 := r.Bytes()
+	arg1 := r.Bytes()
+	arg2 := r.Int()
+	if r.Finish() != nil {
+		return goany.ErrFallback
+	}
+	out, err := port.GoanyMatchList(arg0, arg1, arg2)
+	if err != nil {
+		return err
+	}
+	w.Int(out)
+	return nil
+}
+
 // wireTable is what GoAnythingWire answers: the functions that cross the binary wire, by
 // index, and the batch classes.
 var wireTable = &goany.WireTable{
-	Funcs:   []goany.WireFunc{wireGoanyStristr, wireGoanyStrnstr},
-	Names:   []string{"goany_stristr", "goany_strnstr"},
+	Funcs:   []goany.WireFunc{wireGoanyStristr, wireGoanyStrnstr, wireGoanyMatchList},
+	Names:   []string{"goany_stristr", "goany_strnstr", "goany_match_list"},
 	Batches: []goany.BatchClass{},
 }

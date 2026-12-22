@@ -44,8 +44,8 @@ that license. The wrappers in `wrappers/` call libavutil and are LGPL-2.1-or-lat
 | `base64-go` | `base64.c` | `av_base64_decode` | 963 |  |
 | `base64-wrap-go` | `base64.c`, `base64_internal.h` | `goany_base64_encode` | 423 |  |
 | `mathematics-go` | `mathematics.c` | `av_gcd`, `av_rescale_rnd`, `av_rescale`, `av_compare_mod`, `av_bessel_i0` | 21,142 | float tolerance 1e-15 |
-| `avstring-go` | `avstring.c` | `av_strlcpy`, `av_strlcat`, `av_strcasecmp`, `av_strncasecmp`, `av_match_name`, `av_match_list` | 5,041 | 2 known differences |
-| `avstring-wrap-go` | `avstring.c` | `goany_strstart`, `goany_stristart`, `goany_stristr`, `goany_strnstr` | 3,997 |  |
+| `avstring-go` | `avstring.c` | `av_strlcpy`, `av_strlcat`, `av_strcasecmp`, `av_strncasecmp`, `av_match_name` | 4,312 |  |
+| `avstring-wrap-go` | `avstring.c` | `goany_strstart`, `goany_stristart`, `goany_stristr`, `goany_strnstr`, `goany_match_list` | 4,864 |  |
 | `rational-wrap-go` | `rational.c`, `mathematics.c` | `goany_reduce`, `goany_mul_q`, `goany_div_q`, `goany_add_q`, `goany_sub_q`, `goany_d2q`, `goany_nearer_q`, `goany_q2intfloat`, `goany_rescale_q_rnd`, `goany_rescale_q` | 20,199 |  |
 | `parseutils-go` | `parseutils.c` | `av_parse_video_size`, `av_find_info_tag` | 968 |  |
 | `crc-wrap-go` | `crc.c` | `oneshot_crc`, `oneshot_crc_custom` | 2,741 |  |
@@ -53,8 +53,7 @@ that license. The wrappers in `wrappers/` call libavutil and are LGPL-2.1-or-lat
 | `sha-wrap-go` | `sha.c` (SHA-1, SHA-224, SHA-256) | `oneshot_sha` | 1,477 |  |
 | `murmur3-wrap-go` | `murmur3.c` | `oneshot_murmur3` | 1,415 |  |
 
-59,425 recorded calls in all; `diff` matches every one of them (2 of them as known differences, in
-`avstring-go`), and `gate` passes on all 12 modules. The four modules without `-wrap` export
+59,563 recorded calls in all; `diff` matches every one of them, and `gate` passes on all 12 modules. The four modules without `-wrap` export
 libavutil's own functions with their C signatures: `go/<module>/build/lib<unit>.dylib` (`.so` on
 Linux) links in place of ffmpeg's object, and `cli.c` does so for `mathematics.c` in `check.sh`.
 
@@ -84,6 +83,8 @@ function and the port ports the real function behind it:
   a pointer into the string crosses as its offset, -1 for NULL. `goany_strnstr` passes a
   negative limit or one past the string's end as the string's length, since `av_strnstr` would
   read past the string.
+- `goany_match_list`: `av_match_list` with a NUL separator passed as `,` (see "Undefined behavior"
+  below).
 - `oneshot_crc`, `oneshot_crc_custom`, `oneshot_md5`, `oneshot_sha`, `oneshot_murmur3`: the
   CRC and hash APIs keep state in a context across calls, which a per-call recording cannot
   capture. Each wrapper runs init, update in `chunk`-byte pieces and final; `oneshot_crc`
@@ -108,10 +109,12 @@ than against the wrapper's few lines (more of libavutil than the port covers: se
 - `av_bessel_i0` above 15 calls `exp`: macOS's libm and Go's `math.Exp` differ in the last bit
   for some inputs (25 of 648 recorded cases at first). `mathematics-go` is recorded with
   `--float-tolerance 1e-15`; every other module compares exactly.
-- Undefined behavior in the original, met by `record`'s generated cases: `av_match_list` with a
-  separator that is NUL as a `char` steps past the end of the string (two cases, listed in
-  `go/avstring-go/known-diffs.jsonl`); `av_find_info_tag` with `arg_size` 0 writes its NUL one
-  byte past `arg` (the port writes nothing there, and the recorded buffer agrees).
+- Undefined behavior in the original, met by generated cases: `av_match_list` with a separator that
+  is NUL as a `char` steps past the end of the string and answers from the memory after it. As an
+  export of `avstring-go` it failed `gate` now and then, when a fresh input drew a 0, so it is
+  ported behind `goany_match_list`, which never passes one. `av_find_info_tag` with `arg_size` 0
+  writes its NUL one byte past `arg` (the port writes nothing there, and the recorded buffer
+  agrees).
 
 ## Found in go-anything (not fixed here: this demo edits nothing under `internal/`)
 

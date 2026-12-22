@@ -1,6 +1,6 @@
-// Package port is the Go port of av_strstart, av_stristart, av_stristr and av_strnstr from
-// FFmpeg's libavutil/avstring.c (n9.1), behind the demo's wrappers, which return a pointer into
-// the string as its offset (-1 for NULL). LGPL-2.1-or-later like the code it ports (Copyright
+// Package port is the Go port of av_strstart, av_stristart, av_stristr, av_strnstr and
+// av_match_list from FFmpeg's libavutil/avstring.c (n9.1), behind the demo's wrappers, which return
+// a pointer into the string as its offset (-1 for NULL). LGPL-2.1-or-later like the code it ports (Copyright
 // (c) 2000, 2001, 2002 Fabrice Bellard, Copyright (c) 2007 Mans Rullgard).
 package port
 
@@ -99,4 +99,49 @@ func GoanyStrnstr(haystack []byte, needle []byte, limit int64) (int64, error) {
 		}
 	}
 	return -1, nil
+}
+
+// strchr is C's strchr from i: the index of c, or -1. strchr finds the NUL too.
+func strchr(s []byte, i int, c byte) int {
+	for ; ; i++ {
+		if at(s, i) == c {
+			return i
+		}
+		if at(s, i) == 0 {
+			return -1
+		}
+	}
+}
+
+// GoanyMatchList is av_match_list: whether any of the separator-separated names in name is in list.
+// The wrapper passes a NUL separator as ','.
+func GoanyMatchList(name []byte, list []byte, separator int64) (int64, error) {
+	sep := byte(separator)
+	if sep == 0 {
+		sep = ','
+	}
+	sc := int32(int8(sep))
+	sx := func(c byte) int32 { return int32(int8(c)) }
+	for p := 0; p >= 0 && at(name, p) != 0; {
+		for q := 0; q >= 0 && at(list, q) != 0; {
+			for k := 0; ; k++ {
+				pk, qk := sx(at(name, p+k)), sx(at(list, q+k))
+				if !(pk == qk || (pk*qk == 0 && pk+qk == sc)) {
+					break
+				}
+				if k != 0 && (pk == 0 || pk == sc) {
+					return 1, nil
+				}
+			}
+			q = strchr(list, q, sep)
+			if q >= 0 {
+				q++
+			}
+		}
+		p = strchr(name, p, sep)
+		if p >= 0 {
+			p++
+		}
+	}
+	return 0, nil
 }

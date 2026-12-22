@@ -32,12 +32,7 @@ for dir in go/*-go; do
   echo "== $m"
   "$work/go-anything" build "$dir"
   "$work/go-anything" diff "$dir"
-  # known-diffs.jsonl lists the cases where ffmpeg's behavior is undefined (see the README).
-  known=0
-  if [ -f "$dir/known-diffs.jsonl" ]; then
-    known="$(grep -cv '^//' "$dir/known-diffs.jsonl")"
-  fi
-  CFLAGS="$flags" "$work/go-anything" gate "$dir" --accept-known-diffs "$known"
+  CFLAGS="$flags" "$work/go-anything" gate "$dir"
 done
 
 lib=""

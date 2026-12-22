@@ -1,5 +1,5 @@
 // Package port is the Go port of string functions of FFmpeg's libavutil/avstring.c (n9.1):
-// av_strlcpy, av_strlcat, av_strcasecmp, av_strncasecmp, av_match_name and av_match_list.
+// av_strlcpy, av_strlcat, av_strcasecmp, av_strncasecmp and av_match_name.
 // LGPL-2.1-or-later like the code it ports (Copyright (c) 2000, 2001, 2002 Fabrice Bellard,
 // Copyright (c) 2007 Mans Rullgard). A C string arrives as its bytes without the NUL; reading
 // past its end reads the NUL. char is signed, as on the arm64 macOS the recording was made on.
@@ -141,47 +141,6 @@ func AvMatchName(name []byte, names []byte) (int64, error) {
 		i = p
 		if at(names, p) == ',' {
 			i++
-		}
-	}
-	return 0, nil
-}
-
-// strchr is C's strchr from i: the index of c, or -1. strchr finds the NUL too.
-func strchr(s []byte, i int, c byte) int {
-	for ; ; i++ {
-		if at(s, i) == c {
-			return i
-		}
-		if at(s, i) == 0 {
-			return -1
-		}
-	}
-}
-
-// AvMatchList reports whether any of the separator-separated names in name is in list.
-func AvMatchList(name []byte, list []byte, separator int64) (int64, error) {
-	sep := byte(separator)
-	sc := int32(int8(sep))
-	sx := func(c byte) int32 { return int32(int8(c)) }
-	for p := 0; p >= 0 && at(name, p) != 0; {
-		for q := 0; q >= 0 && at(list, q) != 0; {
-			for k := 0; ; k++ {
-				pk, qk := sx(at(name, p+k)), sx(at(list, q+k))
-				if !(pk == qk || (pk*qk == 0 && pk+qk == sc)) {
-					break
-				}
-				if k != 0 && (pk == 0 || pk == sc) {
-					return 1, nil
-				}
-			}
-			q = strchr(list, q, sep)
-			if q >= 0 {
-				q++
-			}
-		}
-		p = strchr(name, p, sep)
-		if p >= 0 {
-			p++
 		}
 	}
 	return 0, nil
