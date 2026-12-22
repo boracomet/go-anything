@@ -7,8 +7,49 @@
     "ignore_key_order": false,
     "messages": false
   },
-  "cases": 5041,
-  "cases_hash": "6c6e0f3d2b8f597f",
-  "generated": 5041,
-  "dropped": 0
+  "cases": 4312,
+  "cases_hash": "edf3d1a15930c981",
+  "generated": 4312,
+  "dropped": 0,
+  "file_sha256": {
+    "ffmpeg/libavutil/attributes.h": "041300e50a7e4c97d5ab3ea8c92d3db637e7047c8cb021f64ead2874391ee954",
+    "ffmpeg/libavutil/avassert.h": "986182bd395e6559ec1a20243e540018ac99a64f1cd148f203ab6fbc4878f3ac",
+    "ffmpeg/libavutil/avstring.c": "3d6eef9b02946d067465c008d205c3ac5311b008589ceb3fd922ece688482dea",
+    "ffmpeg/libavutil/avstring.h": "630d231013e996b10b2c9aec98c569f8f88dc53a425491d435d868172a53ecb0",
+    "ffmpeg/libavutil/avutil.h": "01a511d927eaab20cf57076611ff5649bc6089d2d766c4b20c9d11c3da095efd",
+    "ffmpeg/libavutil/bprint.c": "f150fe4f8f703d5904c16b86d0e6e80e80f4866a6ba93d10ea48f88d6b0d057c",
+    "ffmpeg/libavutil/bprint.h": "5e3800d797fb8f67ffa7917420d3710c759afaca6f84b655fb64bf4dfa4650d2",
+    "ffmpeg/libavutil/bswap.h": "1d985324139f195d3247c3bb59aa7976c074fbaaf85b8b783f88c178c59f48d3",
+    "ffmpeg/libavutil/common.h": "08f14cf0ea3fede141d3790b30df2ed6edfc5dd81eb3c8181c3a33c314c46bbb",
+    "ffmpeg/libavutil/dynarray.h": "d94e00c37b220c230b23322a9e1fe24d092eda6ef2353953009727652dd1ee51",
+    "ffmpeg/libavutil/error.h": "bcf4f7e69c7e0d658ad6e81611810f7cf1f0b8334ebe948d27e518c459e4104c",
+    "ffmpeg/libavutil/internal.h": "c6376f81246874ef2d5a4a514893def5124658335716bb74f4acbf0e1db63b23",
+    "ffmpeg/libavutil/intfloat.h": "3a29e4eebc8c269cfd867b96de91d8231773d392c12a8820e46eaba96d2b4ca1",
+    "ffmpeg/libavutil/intmath.h": "d6e86cc6400c6363d8d7963546be51ee4339baa6aa34e143b4898a9b33cf1590",
+    "ffmpeg/libavutil/intreadwrite.h": "6e9c404e70f71a02208af81910434e47c501cbe1b0a80116e731cb673f98c734",
+    "ffmpeg/libavutil/log.c": "f5f1b90d779f9fceef997099ec2f55164058b380e46716b541fef397022ca246",
+    "ffmpeg/libavutil/log.h": "b8ef46be6210baadb3ad61eb72ee48e7dd7d6be39c17c3a8bbc8c81ba9e26110",
+    "ffmpeg/libavutil/macros.h": "b63b3a268b096f0eed1e91b821714cff334e5dc5bb34365148704393ae15321e",
+    "ffmpeg/libavutil/mathematics.c": "c38b36d09a886b8a0471fa1c8f0174a1a852f437011d818569ece3824b1d4b6b",
+    "ffmpeg/libavutil/mathematics.h": "e85c71fb77b0fe7823a88db904982e2a9b953e806ced0714fe6cc6b8a0951469",
+    "ffmpeg/libavutil/mem.c": "d9e8fae56ca7132e2cdaa51cc23bf36057cfef11a9e08abb17ca7ef62ae4dfd4",
+    "ffmpeg/libavutil/mem.h": "43e82d29d562a040499c993b92d9da628cda1412bb55f14303a4235ea89999d5",
+    "ffmpeg/libavutil/pixfmt.h": "cdc22010c923bd14584718e33a15f276ed8a210191bbf5a0056c360bfa26683d",
+    "ffmpeg/libavutil/rational.c": "c5f5ef3ee4888963e45fb34746c6411fa1637c0f743e194f94a2194655505761",
+    "ffmpeg/libavutil/rational.h": "f4fb850924b414f9ca35579df4e50d6f406734eb9735bbfbf388ae22ec5a0a9c",
+    "ffmpeg/libavutil/sanitizer.h": "852aebebcabcaf9b90bdc5c1c66826d55f259d55ae2394c69a9842c710c6360e",
+    "ffmpeg/libavutil/thread.h": "6b33c7d1c8b801be17a8cfbbd70c437a5a08c706e626ba4a31c228a13faf74b3",
+    "ffmpeg/libavutil/time.c": "afb6b9bb5182ea615309c25d9fd530a032198cdb2c2c9da1f0c020ae11294d5f",
+    "ffmpeg/libavutil/time.h": "40e11fa242e0585996753affb054443e78be25919b7c3063042d0aaff1656760",
+    "ffmpeg/libavutil/time_internal.h": "a67628259c30eb05cb0c167f145dc7c31fafeaa5ba85da994645ea791f7bdb58",
+    "ffmpeg/libavutil/version.h": "dd1468be9a51ff2c3ea0dcb3517a1c5b6174309e12f1f1a20724f8f0e98183e9"
+  },
+  "runtime": {
+    "program": "cc",
+    "version": "Apple clang version 21.0.0 (clang-2100.3.34.2)"
+  },
+  "boundaries": {
+    "scan": 2,
+    "inputs": 6
+  }
 }

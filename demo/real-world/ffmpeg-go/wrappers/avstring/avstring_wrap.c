@@ -37,3 +37,10 @@ int goany_strnstr(const char *haystack, const char *needle, int limit)
     const char *p = av_strnstr(haystack, needle, limit < 0 || (size_t)limit > n ? n : (size_t)limit);
     return p ? (int)(p - haystack) : -1;
 }
+
+/* separator must not be NUL: av_match_list would step past the NUL that ends each string and read
+ * the memory after it. A NUL is passed as ','. */
+int goany_match_list(const char *name, const char *list, char separator)
+{
+    return av_match_list(name, list, separator ? separator : ',');
+}

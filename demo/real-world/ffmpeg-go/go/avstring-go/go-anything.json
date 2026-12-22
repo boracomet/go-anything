@@ -137,40 +137,16 @@
       "is_generator": false,
       "type_params": [],
       "uses_instanceof": false
-    },
-    {
-      "name": "av_match_list",
-      "file": "ffmpeg/libavutil/avstring.c",
-      "line": 443,
-      "params": [
-        {
-          "name": "name",
-          "ts_type": "pybytes",
-          "optional": false,
-          "rest": false
-        },
-        {
-          "name": "list",
-          "ts_type": "pybytes",
-          "optional": false,
-          "rest": false
-        },
-        {
-          "name": "separator",
-          "ts_type": "int",
-          "optional": false,
-          "rest": false
-        }
-      ],
-      "returns": "int",
-      "is_async": false,
-      "is_generator": false,
-      "type_params": [],
-      "uses_instanceof": false
     }
   ],
   "classes": [],
   "kept": [
+    {
+      "name": "av_match_list",
+      "file": "ffmpeg/libavutil/avstring.c",
+      "line": 443,
+      "reason": "a NUL separator reads past the string; ported behind goany_match_list"
+    },
     {
       "name": "av_strstart",
       "file": "ffmpeg/libavutil/avstring.c",
